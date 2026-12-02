@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/13DaffodilNumber` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDaffodilNumber`](https://github.com/YuZhangWang/CppDaffodilNumber) |
-| 配套博客 | [水仙花数](https://yuzhang.wang/project-cpp-daffodil-number/) |
+| 配套博客 | [水仙花数](https://yuzhang.wang/188-cpp-daffodil-number/) |
 
 ## 目录结构
 
@@ -128,7 +128,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[水仙花数](https://yuzhang.wang/project-cpp-daffodil-number/)
+- 博客文章：[水仙花数](https://yuzhang.wang/188-cpp-daffodil-number/)
 - GitHub 仓库：[CppDaffodilNumber](https://github.com/YuZhangWang/CppDaffodilNumber)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
